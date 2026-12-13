@@ -77,10 +77,6 @@
   <img src="https://streak-stats.demolab.com?user=rokesh-github&theme=tokyonight&hide_border=true" alt="streak" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rokesh-github&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
-</p>
-
 ---
 
 ## 🐍 Contribution Snake
