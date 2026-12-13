@@ -57,12 +57,10 @@
 
 | Project | Stack | Links |
 |---|---|---|
-| 🎥 **AI Video Interview System** – AI recruitment platform with video interviews, real-time speech analysis, emotion detection and AI-generated questions | Java · Spring Boot · Spring Security · JWT · React · MySQL · Gemini/OpenAI · Whisper · OpenCV · WebRTC | — |
+| 🎥 **AI Video Interview System** – AI recruitment platform with video interviews, real-time speech analysis, emotion detection and AI-generated questions | Java · Spring Boot · Spring Security · JWT · React · MySQL · Gemini/OpenAI · Whisper · OpenCV · WebRTC | [Code](https://github.com/rokesh-github/ai-video-interview-system) · [Live demo](https://rokesh-github.github.io/ai-video-interview-system/) |
 | 🤖 **DataOps AI Assistant** – Agentic RAG assistant for dbt / Snowflake / SQL docs with cited answers | Python · FastAPI · LangGraph · ChromaDB · React | [Code](https://github.com/rokesh-github/dataops-ai-assistant) · [Live demo](https://rokesh-github.github.io/dataops-ai-assistant/) |
 | 🎵 **BeatFlow** – Spotify-style music streaming app with playlists, controls and search | React · JavaScript · Tailwind CSS | [Code](https://github.com/rokesh-github/BeatFlow-Spotifyclone-React) |
 | 🏍️ **RideWave** – Responsive bike rental platform built with reusable React components | React · JavaScript · HTML5 · CSS3 | [Code](https://github.com/rokesh-github/Bikerental-React) |
-| 🏦 **Banking Management System** – Accounts, deposits, withdrawals and transaction records | Core Java · OOP | [Code](https://github.com/rokesh-github/banking-management) |
-| 🎟️ **Theater Ticket Booking System** – Schedules, seat reservation, booking and cancellation | Core Java | [Code](https://github.com/rokesh-github/ticket-booking) |
 
 ---
 
