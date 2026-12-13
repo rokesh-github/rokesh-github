@@ -66,27 +66,10 @@
 
 ---
 
-## 📊 GitHub Stats
+## 💻 Developer Console
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rokesh-github&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rokesh-github&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=rokesh-github&theme=tokyonight&hide_border=true" alt="streak" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rokesh-github/rokesh-github/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rokesh-github/rokesh-github/output/github-snake.svg" />
-    <img alt="contribution snake animation" src="https://raw.githubusercontent.com/rokesh-github/rokesh-github/output/github-snake.svg" />
-  </picture>
+  <img src="./assets/terminal.svg" width="100%" alt="Animated terminal: whoami, skills, projects and hire-me" />
 </p>
 
 <p align="center">
